@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SG Esthétique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">SG Esthétique</div>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#tarifs">Tarifs</a></li>
+      <li><a href="#rdv">RDV</a></li>
+      <li><a href="#promo">Promo</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <section id="accueil" class="hero">
+    <div class="hero-content">
+      <h1>Sublimez votre regard avec SG Esthétique</h1>
+      <button onclick="scrollToSection('rdv')">Prendre rendez-vous</button>
+      <button onclick="scrollToSection('tarifs')">Voir les tarifs</button>
+    </div>
+  </section>
+  <section id="tarifs">
+    <h2>Tarifs</h2>
+    <div class="tarifs-columns">
+      <div>
+        <h3>✨ Cils</h3>
+        <ul>
+          <li>Classique : Pose 50 €, Remplissage 15j 35 €</li>
+          <li>Volume Brésilien : Pose 60 €, Remplissage 15j 45 €</li>
+          <li>Volume Égyptien : Pose 65 €, Remplissage 15j 50 €</li>
+          <li>Mega Volume Brésilien : Pose 70 €, Remplissage 15j 55 €</li>
+          <li>Cils 6D : Pose 70 €, Remplissage 15j 55 €</li>
+        </ul>
+        <h3>💎 Prestations</h3>
+        <ul>
+          <li>Microblading : 200 €</li>
+          <li>Design simple : 10 €</li>
+          <li>Design + henné : 20 €</li>
+        </ul>
+        <h3>✂️ Épilation</h3>
+        <ul>
+          <li>Aisselles : 15 €</li>
+          <li>Demi-jambe : 15 €</li>
+          <li>Maillot : 25 €</li>
+          <li>Maillot intégral : 35 €</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Moyens de paiement</h3>
+        <ul>
+          <li>💳 VISA | MasterCard | Virement | 💶 Espèces</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="rdv">
+    <h2>Prendre rendez-vous</h2>
+    <form id="rdvForm">
+      <input type="text" name="nom" placeholder="Nom & prénom" required>
+      <input type="tel" name="tel" placeholder="Numéro de téléphone" required>
+      <select name="prestation" required>
+        <option value="">Sélectionner une prestation</option>
+        <option value="Classique">Classique</option>
+        <option value="Volume Brésilien">Volume Brésilien</option>
+        <option value="Volume Égyptien">Volume Égyptien</option>
+        <option value="Mega Volume Brésilien">Mega Volume Brésilien</option>
+        <option value="Cils 6D">Cils 6D</option>
+        <option value="Microblading">Microblading</option>
+        <option value="Design simple">Design simple</option>
+        <option value="Design + henné">Design + henné</option>
+        <option value="Aisselles">Aisselles</option>
+        <option value="Demi-jambe">Demi-jambe</option>
+        <option value="Maillot">Maillot</option>
+        <option value="Maillot intégral">Maillot intégral</option>
+      </select>
+      <input type="date" name="date" required>
+      <input type="time" name="heure" required>
+      <button type="submit">Envoyer la demande</button>
+    </form>
+    <div id="rdvNotification"></div>
+  </section>
+  <section id="promo">
+    <h2>Promotions</h2>
+    <div id="promoContent">
+      <p>-10% sur Volume Égyptien cette semaine !</p>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>Téléphone : 0694 07 15 42</li>
+      <li>Instagram : <a href="https://instagram.com/cils_studio" target="_blank">@cils_studio</a></li>
+      <li>E-mail : <a href="mailto:gleiselindoso5@gmail.com">gleiselindoso5@gmail.com</a></li>
+      <li>Acompte : <a href="https://pay.sumup.com/b2c/Q7L8LSF4" target="_blank">Lien de paiement</a></li>
+    </ul>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
